@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول — المنصة المؤسسية الموحدة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d63454ebac25dc3a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6E4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F5EC',
+        'on-success-container': '#0D472F',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3DC',
+        'on-warning-container': '#663C00',
+        'info': '#1E56A0',
+        'on-info': '#FFFFFF',
+        'info-container': '#E6F0FC',
+        'on-info-container': '#0E356B',
+        'light-primary': '#13294B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E3FF',
+        'light-on-primary-container': '#021B3D',
+        'light-secondary': '#276958',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9F2E8',
+        'light-on-secondary-container': '#00382C',
+        'light-tertiary': '#633F18',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCBE',
+        'light-on-tertiary-container': '#2D1600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D8DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F7',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E6E8EB',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#D0D5DD',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F4',
+        'light-inverse-primary': '#B2C7F1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B2C7F1',
+        'dark-on-primary': '#1B3053',
+        'dark-primary-container': '#13294B',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#92D3BF',
+        'dark-on-secondary': '#00382C',
+        'dark-secondary-container': '#035141',
+        'dark-on-secondary-container': '#AEF0DA',
+        'dark-tertiary': '#F1BC8B',
+        'dark-on-tertiary': '#492904',
+        'dark-tertiary-container': '#402200',
+        'dark-on-tertiary-container': '#FFDCBE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#4B5F84',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen antialiased">
+
+  <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+
+    <!-- الجانب الأيمن: نموذج تسجيل الدخول واختيار سياق العمل -->
+    <main class="lg:col-span-7 flex flex-col justify-between p-6 sm:p-10 lg:p-12 bg-light-surface-container-lowest">
+      <header class="flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]">account_balance</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">المنصة المؤسسية الموحدة</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">الحوكمة والعمليات والتحول الرقمي</p>
+          </div>
+        </div>
+        <span data-design-text-token="label-md" class="font-label text-label-md px-3 py-1 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant">الإصدار المؤسسي 2.4</span>
+      </header>
+
+      <div class="w-full max-w-md mx-auto my-10 flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">تسجيل الدخول إلى سياق العمل</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            أدخل بياناتك الوظيفية المعتمدة للوصول إلى الكيان والصلاحيات المخصصة لمنصبك.
+          </p>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-5" onsubmit="handleLogin(event)">
+          <!-- البريد الوظيفي أو اسم المستخدم -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">البريد الإلكتروني الوظيفي أو الرقم الوظيفي</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-outline absolute right-3 pointer-events-none">person</span>
+              <input id="username-input" type="text" required value="a.mansour@tarmim.org.sa" placeholder="name@entity.org.sa" class="w-full pr-10 pl-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none text-body-md">
+            </div>
+          </label>
+
+          <!-- كلمة المرور -->
+          <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">كلمة المرور</span>
+              <a href="#" class="text-light-primary hover:underline">
+                <span data-design-text-token="label-md" class="font-label text-label-md">نسيت كلمة المرور؟</span>
+              </a>
+            </div>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-outline absolute right-3 pointer-events-none">lock</span>
+              <input id="password-input" type="password" required value="••••••••••••" placeholder="أدخل كلمة المرور" class="w-full pr-10 pl-10 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none text-body-md">
+              <button type="button" onclick="togglePassword()" aria-label="إظهار أو إخفاء كلمة المرور" class="absolute left-3 text-light-outline hover:text-light-on-surface">
+                <span id="eye-icon" class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <!-- اختيار الكيان الابتدائي عند الدخول -->
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">الكيان التنظيمي الافتراضي للدخول</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <label class="cursor-pointer">
+                <input type="radio" name="entity" value="tarmim" checked class="peer sr-only">
+                <div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest peer-checked:border-light-primary peer-checked:bg-light-primary-container/35 transition-colors duration-state-change ease-state-change flex flex-col gap-1">
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">جمعية ترميم</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">كيان أهلي</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="entity" value="wathar" class="peer sr-only">
+                <div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest peer-checked:border-light-primary peer-checked:bg-light-primary-container/35 transition-colors duration-state-change ease-state-change flex flex-col gap-1">
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">وثر العمارة</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">شركة مستقلة</span>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="entity" value="ghiras" class="peer sr-only">
+                <div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest peer-checked:border-light-primary peer-checked:bg-light-primary-container/35 transition-colors duration-state-change ease-state-change flex flex-col gap-1">
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">وقف غراس</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">كيان وقفي</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-1">
+            <label class="inline-flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">تذكر سياق العمل على هذا الجهاز</span>
+            </label>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary flex items-center gap-1">
+              <span class="material-symbols-outlined text-[16px]">verified_user</span>
+              اتصال مشفر
+            </span>
+          </div>
+
+          <!-- زر الدخول الرئيسي -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded bg-light-primary text-light-on-primary hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">الدخول إلى المنصة</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          </button>
+
+          <!-- خيار الدخول الموحد عبر نفاذ / SSO -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="window.location.href=&#39;../dashboard/Dashboard.html&#39;" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">fingerprint</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">الدخول الموحد عبر النفاذ الوطني (SSO)</span>
+          </button>
+        </form>
+
+        <div id="login-feedback" class="hidden p-3.5 rounded bg-success-container text-on-success-container flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[20px]">check_circle</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">تم التحقق من الصلاحيات بنجاح، جارٍ تحويلك إلى لوحة المعلومات...</span>
+        </div>
+      </div>
+
+      <footer class="flex flex-wrap items-center justify-between gap-4 border-t border-light-outline-variant pt-5">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          جميع العمليات مسجلة آلياً في سجل التدقيق المؤسسي غير القابل للتعديل.
+        </p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="text-light-on-surface-variant hover:text-light-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">سياسة الحوكمة</span>
+          </a>
+          <a href="#" class="text-light-on-surface-variant hover:text-light-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">الدعم الفني</span>
+          </a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- الجانب الأيسر: ملخص البنية المؤسسية والكيانات الثلاثة المستقلة -->
+    <aside class="lg:col-span-5 bg-light-primary text-light-on-primary p-8 lg:p-12 flex flex-col justify-between">
+      <div class="flex flex-col gap-6">
+        <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-on-primary/10 border border-light-on-primary/20">
+          <span class="w-2 h-2 rounded-full bg-light-secondary-container"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary">قاعدة بيانات مركزية • كيانات مستقلة تنظيمياً</span>
+        </div>
+
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary text-balance">
+          المرجع الرقمي الموحد لإدارة الحوكمة والعمليات والتحول الرقمي
+        </h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container text-pretty">
+          تجمع المنصة بيانات وخدمات الكيانات الثلاثة في بنية رقمية آمنة، مع فصل صارم للصلاحيات والهياكل التنظيمية لكل كيان وسياق عمل.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-3 my-8">
+        <div class="p-4 rounded-lg bg-light-on-primary/10 border border-light-on-primary/15 flex items-start gap-3.5">
+          <span class="w-9 h-9 rounded bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">volunteer_activism</span>
+          </span>
+          <div class="flex flex-col gap-0.5">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">جمعية ترميم للتنمية</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">جمعية أهلية غير ربحية • هيكل تنظيمي ولجان حوكمة مستقلة</p>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-lg bg-light-on-primary/10 border border-light-on-primary/15 flex items-start gap-3.5">
+          <span class="w-9 h-9 rounded bg-light-on-primary/15 text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">architecture</span>
+          </span>
+          <div class="flex flex-col gap-0.5">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">شركة وثر العمارة</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">شركة مستقلة تنظيمياً لتنفيذ المشاريع والأعمال الهندسية</p>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-lg bg-light-on-primary/10 border border-light-on-primary/15 flex items-start gap-3.5">
+          <span class="w-9 h-9 rounded bg-light-on-primary/15 text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+          </span>
+          <div class="flex flex-col gap-0.5">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">وقف غراس</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">كيان وقفي مستقل تنظيمياً لإدارة الأصول والاستدامة</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between pt-4 border-t border-light-on-primary/15">
+        <div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary-container">المهلة النظامية للمعاملات</p>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tabular-nums">48 ساعة عمل (باستثناء الإجازات الرسمية)</p>
+        </div>
+        <span class="material-symbols-outlined text-[28px] text-light-primary-container">shield_lock</span>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    function togglePassword() {
+      const input = document.getElementById('password-input');
+      const icon = document.getElementById('eye-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const feedback = document.getElementById('login-feedback');
+      feedback.classList.remove('hidden');
+      setTimeout(() => {
+        window.location.href = '../dashboard/Dashboard.html';
+      }, 600);
+    }
+  </script>
+
+
+</body></html>

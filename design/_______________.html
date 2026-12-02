@@ -1,0 +1,611 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الهيكل التنظيمي — المنصة المؤسسية الموحدة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d63454ebac25dc3a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6E4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F5EC',
+        'on-success-container': '#0D472F',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3DC',
+        'on-warning-container': '#663C00',
+        'info': '#1E56A0',
+        'on-info': '#FFFFFF',
+        'info-container': '#E6F0FC',
+        'on-info-container': '#0E356B',
+        'light-primary': '#13294B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7E3FF',
+        'light-on-primary-container': '#021B3D',
+        'light-secondary': '#276958',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9F2E8',
+        'light-on-secondary-container': '#00382C',
+        'light-tertiary': '#633F18',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCBE',
+        'light-on-tertiary-container': '#2D1600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D8DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F7',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E6E8EB',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#D0D5DD',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F4',
+        'light-inverse-primary': '#B2C7F1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B2C7F1',
+        'dark-on-primary': '#1B3053',
+        'dark-primary-container': '#13294B',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#92D3BF',
+        'dark-on-secondary': '#00382C',
+        'dark-secondary-container': '#035141',
+        'dark-on-secondary-container': '#AEF0DA',
+        'dark-tertiary': '#F1BC8B',
+        'dark-on-tertiary': '#492904',
+        'dark-tertiary-container': '#402200',
+        'dark-on-tertiary-container': '#FFDCBE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#4B5F84',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen antialiased">
+
+  <div class="min-h-screen flex">
+
+    <!-- الشريط الجانبي الرئيسي الموحد (مطابق حرفياً للوحة المعلومات) -->
+    <aside id="app-sidebar" class="w-[260px] shrink-0 bg-light-surface-container-lowest border-l border-light-outline-variant min-h-screen flex flex-col justify-between transition-[width] duration-surface-enter ease-surface-enter">
+      <div>
+        <div class="h-16 px-4 border-b border-light-outline-variant flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5 overflow-hidden">
+            <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]">account_balance</span>
+            </div>
+            <div class="sidebar-label flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface whitespace-nowrap">المنصة المؤسسية</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant whitespace-nowrap">نظام الحوكمة الموحد</span>
+            </div>
+          </div>
+          <button type="button" onclick="toggleSidebar()" aria-label="طي أو توسيع القائمة الجانبية" class="w-8 h-8 rounded hover:bg-light-surface-container-low text-light-on-surface-variant flex items-center justify-center shrink-0">
+            <span id="sidebar-toggle-icon" class="material-symbols-outlined text-[20px]">menu_open</span>
+          </button>
+        </div>
+
+        <nav aria-label="القائمة الرئيسية" class="p-3 flex flex-col gap-1">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">dashboard</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">لوحة المعلومات</span>
+          </a>
+          <a href="../org-structure/OrgStructure.html" class="flex items-center gap-3 px-3 py-2 rounded bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px] shrink-0">account_tree</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">الهيكل التنظيمي</span>
+          </a>
+          <a href="../hr-people/Employees.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">groups</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">الموارد البشرية</span>
+          </a>
+          <a href="../transactions/Transactions.html" class="flex items-center justify-between gap-2 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <div class="flex items-center gap-3 overflow-hidden">
+              <span class="material-symbols-outlined text-[20px] shrink-0">assignment</span>
+              <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">المعاملات والإجراءات</span>
+            </div>
+            <span data-design-text-token="label-sm" class="sidebar-label font-label text-label-sm px-1.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container tabular-nums">12</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">admin_panel_settings</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">الصلاحيات والأدوار</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">gavel</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">الحوكمة والرقابة</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">database</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">قاعدة البيانات</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">analytics</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">التحليل والتقارير</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">apps</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">الخدمات الإلكترونية</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">hub</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">التكاملات والأنظمة</span>
+          </a>
+
+          <div class="my-2 border-t border-light-outline-variant"></div>
+
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">dns</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">إدارة النظام</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] shrink-0">settings</span>
+            <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">الإعدادات</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-3 border-t border-light-outline-variant">
+        <a href="../auth-login/Login.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-error hover:bg-light-error-container/50">
+          <span class="material-symbols-outlined text-[20px] shrink-0">logout</span>
+          <span data-design-text-token="label-lg" class="sidebar-label font-label text-label-lg whitespace-nowrap">تسجيل الخروج</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- منطقة العمل الرئيسية -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- الشريط العلوي الموحد -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="flex items-center gap-2 bg-light-surface-container-low border border-light-outline-variant rounded px-2.5 py-1.5">
+            <span class="material-symbols-outlined text-[18px] text-light-primary">domain</span>
+            <select aria-label="محدد الكيان الحالي" class="bg-transparent border-none p-0 pl-6 text-title-sm font-title text-light-on-surface focus:ring-0 cursor-pointer">
+              <option value="tarmim" selected>جمعية ترميم للتنمية (TRM)</option>
+              <option value="wathar">شركة وثر العمارة (WTH)</option>
+              <option value="ghiras">وقف غراس (GHR)</option>
+            </select>
+          </div>
+
+          <div class="hidden md:flex items-center gap-2 bg-light-secondary-container/60 border border-light-secondary/20 rounded px-2.5 py-1.5">
+            <span class="material-symbols-outlined text-[18px] text-light-secondary">badge</span>
+            <select aria-label="محدد المنصب أو سياق العمل" class="bg-transparent border-none p-0 pl-6 text-label-md font-label text-light-on-secondary-container focus:ring-0 cursor-pointer">
+              <option value="ceo">سياق العمل: الرئيس التنفيذي (جمعية ترميم)</option>
+              <option value="board">سياق العمل: عضو مجلس النظارة (وقف غراس)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="hidden xl:block w-72 relative">
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-outline absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+            <input type="search" placeholder="بحث شامل في المعاملات والأشخاص..." class="w-full pr-9 pl-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-body-sm focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+
+          <button type="button" aria-label="المهام المعلقة" class="relative w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low flex items-center justify-center text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[20px]">task_alt</span>
+            <span class="absolute -top-1 -left-1 min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary text-[11px] font-label flex items-center justify-center tabular-nums">5</span>
+          </button>
+
+          <button type="button" aria-label="الإشعارات" class="relative w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low flex items-center justify-center text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <span class="absolute -top-1 -left-1 min-w-4 h-4 px-1 rounded-full bg-light-error text-light-on-error text-[11px] font-label flex items-center justify-center tabular-nums">3</span>
+          </button>
+
+          <div class="flex items-center gap-2.5 pr-2 border-r border-light-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-title text-title-sm">أم</div>
+            <div class="hidden sm:flex flex-col">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">أ. عبدالله المنصور</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">الرئيس التنفيذي</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- محتوى صفحة الهيكل التنظيمي -->
+      <main class="p-6 flex flex-col gap-6 max-w-[1440px] w-full mx-auto">
+
+        <!-- ترويسة الصفحة وأدوات التحكم -->
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">الهيكل التنظيمي المعتمد — جمعية ترميم للتنمية</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              إدارة الإدارات والأقسام والوحدات والمناصب الشاغرة والشاغلين مع حفظ السجل التاريخي الكامل.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div class="inline-flex rounded border border-light-outline-variant bg-light-surface-container-lowest p-0.5">
+              <button type="button" onclick="setOrgView(&#39;visual&#39;)" id="btn-view-visual" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary">
+                <span class="material-symbols-outlined text-[18px]">account_tree</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">رسم بصري تفاعلي</span>
+              </button>
+              <button type="button" onclick="setOrgView(&#39;tree&#39;)" id="btn-view-tree" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface">
+                <span class="material-symbols-outlined text-[18px]">format_list_bulleted</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">شجرة تنظيمية</span>
+              </button>
+            </div>
+
+            <button onclick="openAddPositionModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary hover:opacity-95">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">إضافة منصب</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ملخص سريع للمناصب -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex items-center justify-between">
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">إجمالي المناصب</p>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">44</p>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-light-primary">badge</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex items-center justify-between">
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">المناصب المشغولة</p>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary tabular-nums">40</p>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-light-secondary">person_check</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex items-center justify-between">
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">المناصب الشاغرة</p>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-warning tabular-nums">4</p>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-warning">person_search</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex items-center justify-between">
+            <div>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">اللجان المنبثقة</p>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">2</p>
+            </div>
+            <span class="material-symbols-outlined text-[24px] text-light-primary">groups_2</span>
+          </div>
+        </div>
+
+        <!-- منطقة العرض الرئيسية: الرسم التفاعلي + لوحة تفاصيل المنصب -->
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- الخريطة التنظيمية التفاعلية (8 أعمدة) -->
+          <section class="xl:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-6 overflow-x-auto">
+
+            <!-- المستوى 1: الجمعية العمومية -->
+            <div class="flex flex-col items-center gap-3">
+              <button type="button" onclick="selectPosition(&#39;الجمعية العمومية&#39;, &#39;أعلى سلطة تنظيمية في الجمعية&#39;, &#39;أعضاء الجمعية العمومية (32 عضواً)&#39;, &#39;لا يوجد (أعلى مستوى)&#39;, &#39;مشغول&#39;, &#39;حوكمة عليا&#39;)" class="w-64 p-3 rounded-lg border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary text-center transition-colors">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">المستوى الأول</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">الجمعية العمومية</span>
+              </button>
+              <div class="w-px h-5 bg-light-outline-variant"></div>
+
+              <!-- المستوى 2: مجلس الإدارة -->
+              <button type="button" onclick="selectPosition(&#39;مجلس الإدارة&#39;, &#39;الجهة الإشرافية العليا ورسم السياسات&#39;, &#39;9 أعضاء منتخبين&#39;, &#39;الجمعية العمومية&#39;, &#39;مشغول&#39;, &#39;مجلس الإدارة&#39;)" class="w-72 p-3.5 rounded-lg border-2 border-light-primary bg-light-primary-container/30 hover:bg-light-primary-container/50 text-center transition-colors">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary block">المستوى الثاني</span>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">مجلس الإدارة</span>
+              </button>
+              <div class="w-px h-5 bg-light-outline-variant"></div>
+
+              <!-- المستوى 3: رئيس مجلس الإدارة واللجان المنبثقة والأدوار المستقلة -->
+              <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-3 items-start pt-2 border-t border-light-outline-variant">
+                <!-- اللجان المنبثقة -->
+                <div class="flex flex-col gap-2">
+                  <button type="button" onclick="selectPosition(&#39;لجنة الترشيحات والمكافآت&#39;, &#39;لجنة منبثقة عن مجلس الإدارة&#39;, &#39;أ. خالد السبيعي (رئيس اللجنة)&#39;, &#39;رئيس مجلس الإدارة&#39;, &#39;مشغول&#39;, &#39;لجان المجلس&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-right">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary block">لجنة منبثقة</span>
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">لجنة الترشيحات والمكافآت</span>
+                  </button>
+                  <button type="button" onclick="selectPosition(&#39;لجنة المراجعة الداخلية&#39;, &#39;الرقابة والتدقيق المالي والإداري&#39;, &#39;د. فهد الحربي (رئيس اللجنة)&#39;, &#39;رئيس مجلس الإدارة&#39;, &#39;مشغول&#39;, &#39;لجان المجلس&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-right">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary block">لجنة منبثقة</span>
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">لجنة المراجعة الداخلية</span>
+                  </button>
+                </div>
+
+                <!-- رئيس مجلس الإدارة -->
+                <div class="flex flex-col items-center gap-2">
+                  <button type="button" onclick="selectPosition(&#39;رئيس مجلس الإدارة&#39;, &#39;قيادة المجلس واعتماد التوجهات الاستراتيجية&#39;, &#39;م. سليمان الراجحي&#39;, &#39;مجلس الإدارة&#39;, &#39;مشغول&#39;, &#39;رئاسة المجلس&#39;)" class="w-full p-3.5 rounded-lg border border-light-primary bg-light-primary text-light-on-primary text-center">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container block">رئاسة المجلس</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md">رئيس مجلس الإدارة</span>
+                  </button>
+                  <div class="w-px h-4 bg-light-outline-variant"></div>
+                </div>
+
+                <!-- الأدوار المرتبطة بالمجلس -->
+                <div class="flex flex-col gap-2">
+                  <button type="button" onclick="selectPosition(&#39;أمين سر مجلس الإدارة&#39;, &#39;توثيق محاضر المجلس ومتابعة القرارات&#39;, &#39;أ. نورة القحطاني&#39;, &#39;رئيس مجلس الإدارة&#39;, &#39;مشغول&#39;, &#39;أمانة المجلس&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-right">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">أمانة المجلس</span>
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">أمين سر مجلس الإدارة</span>
+                  </button>
+                  <button type="button" onclick="selectPosition(&#39;المراجع الداخلي&#39;, &#39;صلاحية اطلاع فقط على سجل التدقيق والعمليات&#39;, &#39;أ. ماجد الشهري&#39;, &#39;لجنة المراجعة الداخلية&#39;, &#39;مشغول&#39;, &#39;الرقابة المستقلة&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-right">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-info block">اطلاع ورقابة مستقلة</span>
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">المراجع الداخلي</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- المستوى 4: الرئيس التنفيذي ومكتبه -->
+              <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-3 items-center pt-2 border-t border-light-outline-variant">
+                <button type="button" onclick="selectPosition(&#39;المشرف العام على مكتب الرئيس التنفيذي&#39;, &#39;تنسيق أعمال المكتب التنفيذي والمتابعة&#39;, &#39;أ. طارق الزهراني&#39;, &#39;الرئيس التنفيذي&#39;, &#39;مشغول&#39;, &#39;مكتب الرئيس التنفيذي&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">مكتب تنفيذي</span>
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">المشرف العام على مكتب الرئيس التنفيذي</span>
+                </button>
+
+                <button type="button" onclick="selectPosition(&#39;الرئيس التنفيذي&#39;, &#39;الإدارة التنفيذية العليا للجمعية&#39;, &#39;أ. عبدالله المنصور&#39;, &#39;رئيس مجلس الإدارة&#39;, &#39;مشغول&#39;, &#39;الإدارة التنفيذية&#39;)" class="p-4 rounded-lg border-2 border-light-secondary bg-light-secondary-container/40 hover:bg-light-secondary-container/70 text-center">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary block">الإدارة التنفيذية</span>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">الرئيس التنفيذي</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant block">أ. عبدالله المنصور</span>
+                </button>
+
+                <button type="button" onclick="selectPosition(&#39;مستشار الرئيس التنفيذي&#39;, &#39;تقديم الاستشارات التطويرية والحوكمة&#39;, &#39;منصب شاغر&#39;, &#39;الرئيس التنفيذي&#39;, &#39;شاغر&#39;, &#39;مكتب الرئيس التنفيذي&#39;)" class="p-3 rounded border border-dashed border-warning bg-warning-container/40 hover:bg-warning-container/70 text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container block">منصب شاغر</span>
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">مستشار الرئيس التنفيذي</span>
+                </button>
+              </div>
+
+              <div class="w-px h-5 bg-light-outline-variant"></div>
+
+              <!-- المستوى 5: مساعد الرئيس التنفيذي ومدراء الإدارات -->
+              <div class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2 border-t border-light-outline-variant">
+                <button type="button" onclick="selectPosition(&#39;مساعد الرئيس التنفيذي&#39;, &#39;الإشراف المباشر على العمليات التشغيلية&#39;, &#39;أ. سارة العتيبي&#39;, &#39;الرئيس التنفيذي&#39;, &#39;مشغول&#39;, &#39;القيادة التنفيذية&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary block">مساعد تنفيذي</span>
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface block">مساعد الرئيس التنفيذي</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">أ. سارة العتيبي</span>
+                </button>
+
+                <button type="button" onclick="selectPosition(&#39;مدير إدارة الموارد البشرية&#39;, &#39;إدارة شؤون الأشخاص والتكليفات والحضور&#39;, &#39;أ. ريم المطيري&#39;, &#39;مساعد الرئيس التنفيذي&#39;, &#39;مشغول&#39;, &#39;إدارة الموارد البشرية&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">مدير إدارة</span>
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface block">إدارة الموارد البشرية</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">أ. ريم المطيري</span>
+                </button>
+
+                <button type="button" onclick="selectPosition(&#39;مدير إدارة المشاريع التنموية&#39;, &#39;تنفيذ مشاريع الترميم والتأهيل&#39;, &#39;م. عمر الغامدي&#39;, &#39;مساعد الرئيس التنفيذي&#39;, &#39;مشغول&#39;, &#39;إدارة المشاريع&#39;)" class="p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">مدير إدارة</span>
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface block">إدارة المشاريع التنموية</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">م. عمر الغامدي</span>
+                </button>
+
+                <button type="button" onclick="selectPosition(&#39;مدير وحدة المتطوعين&#39;, &#39;تنظيم واستقطاب المتطوعين الميدانيين&#39;, &#39;منصب شاغر (تكليف مؤقت)&#39;, &#39;مدير إدارة المشاريع التنموية&#39;, &#39;شاغر&#39;, &#39;وحدة المتطوعين&#39;)" class="p-3 rounded border border-dashed border-warning bg-warning-container/40 hover:bg-warning-container/70 text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container block">رئيس وحدة • شاغر</span>
+                  <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface block">وحدة المتطوعين</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-warning-container">بانتظار اعتماد التكليف</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- لوحة تفاصيل المنصب وإجراءاته (4 أعمدة) -->
+          <aside class="xl:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col gap-5 sticky top-24">
+            <div class="flex items-start justify-between gap-3 border-b border-light-outline-variant pb-4">
+              <div>
+                <span id="pos-status-badge" data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container inline-block mb-2">مشغول</span>
+                <h2 id="pos-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">الرئيس التنفيذي</h2>
+                <p id="pos-dept" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">الإدارة التنفيذية • جمعية ترميم للتنمية</p>
+              </div>
+              <span class="material-symbols-outlined text-[24px] text-light-primary">badge</span>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="p-3 rounded bg-light-surface-container-low">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">شاغل المنصب الحالي</span>
+                <span id="pos-holder" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أ. عبدالله المنصور</span>
+              </div>
+
+              <div class="p-3 rounded bg-light-surface-container-low">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">المدير المباشر / التبعية التنظيمية</span>
+                <span id="pos-manager" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">رئيس مجلس الإدارة</span>
+              </div>
+
+              <div class="p-3 rounded bg-light-surface-container-low">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">الوصف والمهام التنظيمية</span>
+                <p id="pos-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">الإدارة التنفيذية العليا للجمعية وتنفيذ قرارات مجلس الإدارة والإشراف على الإدارات.</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2 pt-3 border-t border-light-outline-variant">
+              <button type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary hover:opacity-95">
+                <span class="material-symbols-outlined text-[18px]">edit</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">تعديل بيانات المنصب</span>
+              </button>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-[18px]">swap_horiz</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">نقل لإدارة</span>
+                </button>
+                <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded border border-light-error/40 text-light-error hover:bg-light-error-container/40">
+                  <span class="material-symbols-outlined text-[18px]">archive</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">إلغاء مع حفظ السجل</span>
+                </button>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- نافذة إضافة منصب جديد -->
+  <div id="add-position-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/40 flex items-center justify-center p-4">
+    <div class="w-full max-w-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-6 flex flex-col gap-5">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">إضافة منصب تنظيمي جديد</h3>
+        <button type="button" onclick="closeAddPositionModal()" aria-label="إغلاق" class="w-8 h-8 rounded hover:bg-light-surface-container-low flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-4">
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md">مسمى المنصب</span>
+          <input type="text" placeholder="مثال: أخصائي جودة ومشاريع" class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md">الإدارة / الوحدة</span>
+          <select class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">
+            <option>إدارة المشاريع التنموية</option>
+            <option>إدارة الموارد البشرية</option>
+            <option>مكتب الرئيس التنفيذي</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md">التبعية المباشرة (المدير المباشر)</span>
+          <select class="w-full px-3 py-2 rounded border border-light-outline-variant text-body-md">
+            <option>مدير إدارة المشاريع التنموية</option>
+            <option>مساعد الرئيس التنفيذي</option>
+            <option>الرئيس التنفيذي</option>
+          </select>
+        </label>
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-3 border-t border-light-outline-variant">
+        <button type="button" onclick="closeAddPositionModal()" class="px-4 py-2 rounded border border-light-outline-variant text-light-on-surface">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">إلغاء</span>
+        </button>
+        <button type="button" onclick="closeAddPositionModal()" class="px-4 py-2 rounded bg-light-primary text-light-on-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">حفظ المنصب</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById('app-sidebar');
+      const labels = document.querySelectorAll('.sidebar-label');
+      const icon = document.getElementById('sidebar-toggle-icon');
+      const isCollapsed = sidebar.classList.contains('w-[72px]');
+      sidebar.classList.toggle('w-[72px]', !isCollapsed);
+      sidebar.classList.toggle('w-[260px]', isCollapsed);
+      labels.forEach(el => el.classList.toggle('hidden', !isCollapsed));
+      icon.textContent = isCollapsed ? 'menu_open' : 'menu';
+    }
+
+    function selectPosition(title, desc, holder, manager, status, dept) {
+      document.getElementById('pos-title').textContent = title;
+      document.getElementById('pos-desc').textContent = desc;
+      document.getElementById('pos-holder').textContent = holder;
+      document.getElementById('pos-manager').textContent = manager;
+      document.getElementById('pos-dept').textContent = dept + ' • جمعية ترميم للتنمية';
+      const badge = document.getElementById('pos-status-badge');
+      badge.textContent = status;
+      if (status === 'شاغر') {
+        badge.className = 'font-label text-label-md px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container inline-block mb-2';
+      } else {
+        badge.className = 'font-label text-label-md px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container inline-block mb-2';
+      }
+    }
+
+    function setOrgView(mode) {
+      const vBtn = document.getElementById('btn-view-visual');
+      const tBtn = document.getElementById('btn-view-tree');
+      if (mode === 'visual') {
+        vBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary';
+        tBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface';
+      } else {
+        tBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary';
+        vBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface';
+      }
+    }
+
+    function openAddPositionModal() { document.getElementById('add-position-modal').classList.remove('hidden'); }
+    function closeAddPositionModal() { document.getElementById('add-position-modal').classList.add('hidden'); }
+  </script>
+
+
+</body></html>
